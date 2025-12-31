@@ -1,6 +1,9 @@
 Welcome to the Terrafirma_Engineering_FanWiki wiki! <br>
-테라퍼마 엔지니어링 모드팩의 팬 위키입니다. <br>
-저는 모드팩 개발자가 아니고, 그냥 제가 힘들어서 + 까먹어서 + 모아서 정리하려고 위키 판 거에요..
+테라퍼마 엔지니어링 모드팩의 팬 위키입니다. <p>
+저는 모드팩 개발자가 아니고, 그냥 제가 힘들어서 + 까먹어서 + 모아서 정리하려고 위키 판 거에요..<p>
++ 테라퍼마 엔지니어링 모드팩 배포처 : https://www.curseforge.com/minecraft/modpacks/terrafirma-engineering
+<p>
+
 
 + 기본적인_인터페이스
   + 인벤토리/기본제작 : 키보드 E 키를 누르시오. 
